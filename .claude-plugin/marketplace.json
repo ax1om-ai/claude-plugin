@@ -1,0 +1,38 @@
+{
+  "name": "ax1om",
+  "owner": {
+    "name": "ax1om",
+    "email": "support@ax1om.ai",
+    "url": "https://ax1om.ai"
+  },
+  "description": "The ax1om plugin: connect the ax1om MCP server and run the scoring workflow from Claude Code.",
+  "plugins": [
+    {
+      "name": "ax1om",
+      "source": "./plugins/ax1om",
+      "displayName": "ax1om",
+      "description": "Modeling engine for AI agents. Train, validate, and explain predictive models on your CRM or CSV data: scoring, timing, forecasting. Every model carries leakage checks, validation status, and feature importance.",
+      "version": "0.1.0",
+      "author": {
+        "name": "ax1om",
+        "email": "support@ax1om.ai",
+        "url": "https://ax1om.ai"
+      },
+      "homepage": "https://ax1om.ai/docs/mcp",
+      "license": "Apache-2.0",
+      "category": "analytics",
+      "keywords": [
+        "predictive-analytics",
+        "lead-scoring",
+        "machine-learning",
+        "revops",
+        "crm",
+        "sales",
+        "analytics",
+        "model-validation",
+        "explainability",
+        "salesforce"
+      ]
+    }
+  ]
+}

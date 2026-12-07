@@ -1,0 +1,26 @@
+{
+  "name": "ax1om",
+  "displayName": "ax1om",
+  "version": "0.1.0",
+  "description": "Modeling engine for AI agents. Train, validate, and explain predictive models on your CRM or CSV data: scoring, timing, forecasting. Every model carries leakage checks, validation status, and feature importance.",
+  "author": {
+    "name": "ax1om",
+    "email": "support@ax1om.ai",
+    "url": "https://ax1om.ai"
+  },
+  "homepage": "https://ax1om.ai/docs/mcp",
+  "license": "Apache-2.0",
+  "keywords": [
+    "predictive-analytics",
+    "lead-scoring",
+    "machine-learning",
+    "revops",
+    "crm",
+    "sales",
+    "analytics",
+    "model-validation",
+    "explainability",
+    "salesforce"
+  ],
+  "mcpServers": "./.mcp.json"
+}

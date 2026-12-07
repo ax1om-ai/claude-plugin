@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ax1om": {
+      "type": "http",
+      "url": "https://api.ax1om.ai/mcp"
+    }
+  }
+}
